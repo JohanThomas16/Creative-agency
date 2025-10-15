@@ -1,0 +1,445 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Studio Kinetic - Digital Experiences That Move</title>
+    <meta name="description" content="We craft immersive digital experiences that push the boundaries of what's possible on the web.">
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+</head>
+<body>
+    <!-- Loading Screen -->
+    <div class="loading-screen" id="loadingScreen">
+        <div class="loading-content">
+            <div class="loading-logo">⚡</div>
+            <div class="loading-text">Studio Kinetic</div>
+            <div class="loading-progress">
+                <div class="loading-bar"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="nav" id="navigation">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <span class="logo-icon">⚡</span>
+                <span class="logo-text">Studio Kinetic</span>
+            </div>
+            
+            <div class="nav-menu" id="navMenu">
+                <a href="#home" class="nav-link">Home</a>
+                <a href="#about" class="nav-link">About</a>
+                <a href="#work" class="nav-link">Work</a>
+                <a href="#services" class="nav-link">Services</a>
+                <a href="#contact" class="nav-link">Contact</a>
+            </div>
+            
+            <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+                <span class="hamburger-line"></span>
+                <span class="hamburger-line"></span>
+                <span class="hamburger-line"></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-background">
+            <div class="gradient-orb orb-1"></div>
+            <div class="gradient-orb orb-2"></div>
+            <div class="gradient-orb orb-3"></div>
+        </div>
+        
+        <div class="floating-elements">
+            <div class="floating-element element-1">⚡</div>
+            <div class="floating-element element-2">✨</div>
+            <div class="floating-element element-3">🚀</div>
+            <div class="floating-element element-4">💫</div>
+        </div>
+        
+        <div class="hero-container">
+            <div class="hero-content">
+                <h1 class="hero-title">
+                    <span class="title-line">
+                        <span class="word">We</span>
+                        <span class="word">Create</span>
+                    </span>
+                    <span class="title-line">
+                        <span class="word">Digital</span>
+                        <span class="word">Magic</span>
+                    </span>
+                </h1>
+                
+                <p class="hero-subtitle">
+                    <span class="subtitle-line">Transforming brands through motion,</span>
+                    <span class="subtitle-line">interaction, and seamless user experiences</span>
+                </p>
+                
+                <p class="hero-description">
+                    We craft immersive digital experiences that push the boundaries of what's possible on the web. Our team combines cutting-edge technology with artistic vision.
+                </p>
+                
+                <div class="hero-cta">
+                    <button class="btn btn-primary ripple-effect">
+                        <span class="btn-text">Explore Our Work</span>
+                        <div class="btn-ripple"></div>
+                    </button>
+                    <button class="btn btn-secondary ripple-effect">
+                        <span class="btn-text">Start Project</span>
+                        <div class="btn-ripple"></div>
+                    </button>
+                </div>
+            </div>
+        </div>
+        
+        <div class="scroll-indicator">
+            <div class="scroll-text">Scroll to explore</div>
+            <div class="scroll-arrow">↓</div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features" id="about">
+        <div class="section-container">
+            <h2 class="section-title">
+                <span class="title-word">Pushing</span>
+                <span class="title-word">Creative</span>
+                <span class="title-word">Boundaries</span>
+            </h2>
+            
+            <div class="section-subtitle">
+                <p>For over 5 years, we've been creating award-winning digital experiences for forward-thinking brands.</p>
+            </div>
+            
+            <div class="stats-grid">
+                <div class="stat-item">
+                    <div class="stat-number" data-target="150">0</div>
+                    <div class="stat-label">Projects Launched</div>
+                    <div class="stat-progress">
+                        <div class="progress-bar"></div>
+                    </div>
+                </div>
+                
+                <div class="stat-item">
+                    <div class="stat-number" data-target="98">0</div>
+                    <div class="stat-label">Client Satisfaction</div>
+                    <div class="stat-progress">
+                        <div class="progress-bar"></div>
+                    </div>
+                </div>
+                
+                <div class="stat-item">
+                    <div class="stat-number" data-target="50">0</div>
+                    <div class="stat-label">Awards Won</div>
+                    <div class="stat-progress">
+                        <div class="progress-bar"></div>
+                    </div>
+                </div>
+                
+                <div class="stat-item">
+                    <div class="stat-number" data-target="12">0</div>
+                    <div class="stat-label">Team Members</div>
+                    <div class="stat-progress">
+                        <div class="progress-bar"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio Section with Horizontal Scroll -->
+    <section class="portfolio" id="work">
+        <div class="section-container">
+            <h2 class="section-title">
+                <span class="title-word">Featured</span>
+                <span class="title-word">Projects</span>
+            </h2>
+            
+            <div class="portfolio-scroll-container">
+                <div class="portfolio-grid">
+                    <div class="project-card" data-year="2024">
+                        <div class="project-image" style="background: linear-gradient(135deg, #FF6B9D, #FF8DA1);"></div>
+                        <div class="project-content">
+                            <div class="project-meta">
+                                <span class="project-year">2024</span>
+                                <span class="project-category">E-commerce</span>
+                            </div>
+                            <h3 class="project-title">Lunar Cosmetics</h3>
+                            <p class="project-description">Immersive product showcase with 3D animations</p>
+                            <div class="project-link">
+                                <span>View Case Study</span>
+                                <div class="link-arrow">→</div>
+                            </div>
+                        </div>
+                        <div class="project-hover-effect"></div>
+                    </div>
+                    
+                    <div class="project-card" data-year="2024">
+                        <div class="project-image" style="background: linear-gradient(135deg, #4ECDC4, #44A08D);"></div>
+                        <div class="project-content">
+                            <div class="project-meta">
+                                <span class="project-year">2024</span>
+                                <span class="project-category">Automotive</span>
+                            </div>
+                            <h3 class="project-title">Velocity Motors</h3>
+                            <p class="project-description">Interactive car configurator with real-time rendering</p>
+                            <div class="project-link">
+                                <span>View Case Study</span>
+                                <div class="link-arrow">→</div>
+                            </div>
+                        </div>
+                        <div class="project-hover-effect"></div>
+                    </div>
+                    
+                    <div class="project-card" data-year="2023">
+                        <div class="project-image" style="background: linear-gradient(135deg, #45B7D1, #96C93D);"></div>
+                        <div class="project-content">
+                            <div class="project-meta">
+                                <span class="project-year">2023</span>
+                                <span class="project-category">Fintech</span>
+                            </div>
+                            <h3 class="project-title">Nexus Financial</h3>
+                            <p class="project-description">Dashboard with animated data visualizations</p>
+                            <div class="project-link">
+                                <span>View Case Study</span>
+                                <div class="link-arrow">→</div>
+                            </div>
+                        </div>
+                        <div class="project-hover-effect"></div>
+                    </div>
+                    
+                    <div class="project-card" data-year="2023">
+                        <div class="project-image" style="background: linear-gradient(135deg, #96CEB4, #FFEAA7);"></div>
+                        <div class="project-content">
+                            <div class="project-meta">
+                                <span class="project-year">2023</span>
+                                <span class="project-category">Sustainability</span>
+                            </div>
+                            <h3 class="project-title">Urban Gardens</h3>
+                            <p class="project-description">Environmental storytelling through scroll animations</p>
+                            <div class="project-link">
+                                <span>View Case Study</span>
+                                <div class="link-arrow">→</div>
+                            </div>
+                        </div>
+                        <div class="project-hover-effect"></div>
+                    </div>
+                    
+                    <div class="project-card" data-year="2023">
+                        <div class="project-image" style="background: linear-gradient(135deg, #FFEAA7, #FF9F43);"></div>
+                        <div class="project-content">
+                            <div class="project-meta">
+                                <span class="project-year">2023</span>
+                                <span class="project-category">Medical</span>
+                            </div>
+                            <h3 class="project-title">Pulse Healthcare</h3>
+                            <p class="project-description">Patient portal with intuitive micro-interactions</p>
+                            <div class="project-link">
+                                <span>View Case Study</span>
+                                <div class="link-arrow">→</div>
+                            </div>
+                        </div>
+                        <div class="project-hover-effect"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services" id="services">
+        <div class="section-container">
+            <h2 class="section-title">
+                <span class="title-word">Our</span>
+                <span class="title-word">Services</span>
+            </h2>
+            
+            <div class="services-grid">
+                <div class="service-card" data-bg="var(--color-bg-1)">
+                    <div class="service-icon">💻</div>
+                    <h3 class="service-title">Web Development</h3>
+                    <p class="service-description">Custom websites with advanced animations and interactions</p>
+                    <div class="service-hover-effect"></div>
+                </div>
+                
+                <div class="service-card" data-bg="var(--color-bg-2)">
+                    <div class="service-icon">🎨</div>
+                    <h3 class="service-title">UI/UX Design</h3>
+                    <p class="service-description">User-centered design with focus on micro-interactions</p>
+                    <div class="service-hover-effect"></div>
+                </div>
+                
+                <div class="service-card" data-bg="var(--color-bg-3)">
+                    <div class="service-icon">🎬</div>
+                    <h3 class="service-title">Motion Graphics</h3>
+                    <p class="service-description">Branded animations and visual storytelling</p>
+                    <div class="service-hover-effect"></div>
+                </div>
+                
+                <div class="service-card" data-bg="var(--color-bg-4)">
+                    <div class="service-icon">⚡</div>
+                    <h3 class="service-title">Performance Optimization</h3>
+                    <p class="service-description">60fps animations optimized for all devices</p>
+                    <div class="service-hover-effect"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Team Section -->
+    <section class="team">
+        <div class="section-container">
+            <h2 class="section-title">
+                <span class="title-word">Meet</span>
+                <span class="title-word">The</span>
+                <span class="title-word">Team</span>
+            </h2>
+            
+            <div class="team-grid">
+                <div class="team-member">
+                    <div class="member-avatar" style="background: #FF6B6B;">
+                        <span class="avatar-text">AC</span>
+                    </div>
+                    <div class="member-info">
+                        <h3 class="member-name">Alex Chen</h3>
+                        <p class="member-role">Creative Director</p>
+                        <p class="member-bio">Visionary leader with 8+ years in digital design</p>
+                    </div>
+                    <div class="member-hover-effect"></div>
+                </div>
+                
+                <div class="team-member">
+                    <div class="member-avatar" style="background: #4ECDC4;">
+                        <span class="avatar-text">SK</span>
+                    </div>
+                    <div class="member-info">
+                        <h3 class="member-name">Sarah Kim</h3>
+                        <p class="member-role">Lead Developer</p>
+                        <p class="member-bio">Frontend specialist with expertise in GSAP and WebGL</p>
+                    </div>
+                    <div class="member-hover-effect"></div>
+                </div>
+                
+                <div class="team-member">
+                    <div class="member-avatar" style="background: #45B7D1;">
+                        <span class="avatar-text">MJ</span>
+                    </div>
+                    <div class="member-info">
+                        <h3 class="member-name">Marcus Johnson</h3>
+                        <p class="member-role">Motion Designer</p>
+                        <p class="member-bio">Animation expert creating seamless user experiences</p>
+                    </div>
+                    <div class="member-hover-effect"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+        <div class="section-container">
+            <h2 class="section-title">
+                <span class="title-word">Start</span>
+                <span class="title-word">Your</span>
+                <span class="title-word">Project</span>
+            </h2>
+            
+            <div class="contact-content">
+                <div class="contact-info">
+                    <h3>Ready to start your project?</h3>
+                    <p>Let's discuss how we can bring your ideas to life with cutting-edge web technologies and stunning animations.</p>
+                    
+                    <div class="contact-methods">
+                        <div class="contact-method">
+                            <div class="method-icon">📧</div>
+                            <div class="method-info">
+                                <div class="method-label">Email</div>
+                                <div class="method-value">hello@portfolio.dev</div>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-method">
+                            <div class="method-icon">💬</div>
+                            <div class="method-info">
+                                <div class="method-label">Response Time</div>
+                                <div class="method-value">Within 24 hours</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <form class="contact-form">
+                    <div class="form-group">
+                        <label class="form-label">Name</label>
+                        <input type="text" class="form-input" required>
+                        <div class="input-focus-line"></div>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label class="form-label">Email</label>
+                        <input type="email" class="form-input" required>
+                        <div class="input-focus-line"></div>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label class="form-label">Project Type</label>
+                        <select class="form-input">
+                            <option value="">Select project type</option>
+                            <option value="landing-page">Landing Page</option>
+                            <option value="web-app">Web Application</option>
+                            <option value="animation">Animation Project</option>
+                            <option value="consultation">Consultation</option>
+                        </select>
+                        <div class="input-focus-line"></div>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label class="form-label">Message</label>
+                        <textarea class="form-input" rows="4" placeholder="Tell me about your project..."></textarea>
+                        <div class="input-focus-line"></div>
+                    </div>
+                    
+                    <button type="submit" class="btn btn-primary btn-full ripple-effect">
+                        <span class="btn-text">Send Message</span>
+                        <div class="btn-ripple"></div>
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="section-container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <span class="logo-icon">⚡</span>
+                    <span class="logo-text">Studio Kinetic</span>
+                </div>
+                
+                <div class="footer-links">
+                    <a href="#home" class="footer-link">Home</a>
+                    <a href="#about" class="footer-link">About</a>
+                    <a href="#work" class="footer-link">Work</a>
+                    <a href="#contact" class="footer-link">Contact</a>
+                </div>
+                
+                <div class="footer-social">
+                    <a href="#" class="social-link" target="_blank">GitHub</a>
+                    <a href="#" class="social-link" target="_blank">LinkedIn</a>
+                    <a href="#" class="social-link" target="_blank">Twitter</a>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2025 Studio Kinetic. Digital Experiences That Move.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+</html>
